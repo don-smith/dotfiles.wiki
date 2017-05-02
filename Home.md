@@ -33,7 +33,7 @@ scratch this time.
 * `pacman -S git openssh`
 * `mkdir -p ~/.config/i3 ~/.config/i3status ~/.config/nvim ~/projects`
 * `cd ~/projects`
-* `git clone git@github.com:locksmithdon/dotfiles.git`
+* `git clone git@github.com:don-smith/dotfiles.git`
 * `cd dotfiles`
 * `./link`
 
