@@ -102,7 +102,11 @@ scratch this time.
   - Start the service with `sudo systemctl start docker`
   - Verify all is good with `docker info` (make sure overlay is the storage driver)
   - To spin up a Ruby on Rails environment, there is a [good tutorial](https://docs.docker.com/compose/rails).
-  
+
+## Other
+
+* `ranger` is a good terminal file manager (even though I rarely use one). If you install it, install `highlight` as well so you can get syntax highlighted file previews. Don't forget to `ranger --copy-config=all` or at least `ranger --copy-config=scope` to enable it.
+
 ## Confession
 
 I didn't end up documenting all of the steps. It was very late and I hadn't planned on repaving my machine.
