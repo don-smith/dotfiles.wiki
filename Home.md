@@ -31,7 +31,7 @@ scratch this time.
 ## Install dotfiles
 
 * `pacman -S git openssh`
-* `mkdir -p ~/.config/i3 ~/.config/i3status ~/.config/nvim ~/projects`
+* `mkdir -p ~/.config/i3 ~/.config/i3status ~/.config/nvim ~/.config/termite ~/projects`
 * `cd ~/projects`
 * `git clone git@github.com:don-smith/dotfiles.git`
 * `cd dotfiles`
