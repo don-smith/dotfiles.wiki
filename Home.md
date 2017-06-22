@@ -40,7 +40,7 @@ scratch this time.
 ## Prepare terminal
 
 * Install Oh-my-Zsh
-* `pacin gnome-terminal polkit-gnome xclip`
+* `pacin termite polkit-gnome xclip`
 * Install Tmux
   - `pacin tmux`
   - `mkdir -p ~/.tmux/plugins`
