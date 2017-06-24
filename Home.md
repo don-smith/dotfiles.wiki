@@ -60,11 +60,6 @@ scratch this time.
   - `nvim +PluginInstall +qall`
   - `nvim +UpdateRemotePlugins +qall`
 * Install yaourt using [these instructions](https://archlinux.fr/yaourt-en)
-* Run `gnome-terminal --show-menubar`
-  - Dark theme
-  - Source Code Pro for Powerline 
-  - Create 2 profiles: tmux and no-tmux
-    * `tmux new-session -A -s zsh` to attach to existing session
 
 ## Install GUI
 
