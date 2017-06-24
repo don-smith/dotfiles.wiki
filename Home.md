@@ -11,11 +11,7 @@ scratch this time.
 * Follow along with the [Arch Linux Installation Guide](https://wiki.archlinux.org/index.php/Installation_guide)
 * Boot and install off the thumb drive
   - Connect to a wifi network with `wifi-menu`
-  - Copy over previously used files and folders
-    * After running `genfstab`, merge in previous `/etc/fstab`
-    * `/etc/locale.conf`, `/etc/hostname`
-    * `/boot/EFI` and `/boot/loaders`
-  - I use `systemd-boot` as a bootloader
+  - I use the GRUB bootloader
   
 ## Setup default shell and user
 
