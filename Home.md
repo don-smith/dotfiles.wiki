@@ -8,10 +8,7 @@ scratch this time.
 ## Arch Installation
 
 * Start with a bootable thumb drive that includes the latest version
-* Follow along with the [Arch Linux Installation Guide](https://wiki.archlinux.org/index.php/Installation_guide)
-* Boot and install off the thumb drive
-  - Connect to a wifi network with `wifi-menu`
-  - I use the GRUB bootloader
+* Follow along with this [Arch Linux Installation Guide for an encrypted filesystem](https://gist.github.com/HardenedArray/31915e3d73a4ae45adc0efa9ba458b07).
   
 ## Setup default shell and user
 
