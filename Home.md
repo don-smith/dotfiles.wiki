@@ -42,6 +42,7 @@ scratch this time.
   - `nvm install --lts`
   - `nvm use --lts`
   - `nvm alias default [latest LTS version]`
+  - If you get the "nvm is not compatible with the npm config prefix" error, run `npm --prefix="$NVM_DIR/versions/node/vX.X.X" set prefix "$NVM_DIR/versions/node/vX.X.X"
 * Install Oh-my-Zsh
   - `sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 * Install OMZ Spaceship theme
