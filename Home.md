@@ -130,6 +130,12 @@ scratch this time.
   - To spin up a Ruby on Rails environment, there is a [good tutorial](https://docs.docker.com/compose/rails).
 
 
+## Increase max number of file watchers
+
+    ```
+    echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl --system
+    ```
+
 ## Don't forget
 
 * The dotfiles were cloned using `https`. After creating a new SSH key for GitHub, change the remote URL: `git remote set-url origin git@github.com:don-smith/dotfiles.git`
