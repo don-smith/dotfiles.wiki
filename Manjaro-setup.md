@@ -1,6 +1,6 @@
-From a base Manjaro i3 edition install:
+> Note: This is just a draft I wrote while doing a recent setup. I'll make it pretty later/next time.
 
-This is just a draft I wrote while doing a recent setup. I'll make it pretty later/next time.
+From a base Manjaro i3 edition install:
 
 1. Update all packages using _pacman_ (pamac-manager utility).
 1. Enable AUR repositories in the pamac-manager utility.
