@@ -17,7 +17,7 @@ scratch this time.
 ## Setup default shell and user
 
 * Install Zsh and set it as the default shell
-  - `pacman -S zsh zsh-completions sudo`
+  - `pacman -S vi zsh zsh-completions sudo`
 * Add my user account
   - `useradd -m -G wheel -s /bin/zsh don`
   - `passwd don`
