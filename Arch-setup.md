@@ -56,18 +56,18 @@ scratch this time.
   - `source-file ~/.tmux.conf`
   - Ctrl-b I to install the tmux plugins
 * Install the Powerline status bar
-  - `pacin python python-pip python-pylint python-setuptools`
+  - `pacman -S python python-pip python-pylint python-setuptools`
   - `sudo pip install powerline-status`
   - `gcl https://github.com/powerline/fonts.git ~/repos/powerline-fonts`
   - `~/repos/powerline-fonts/install.sh`
 * Setup NeoVim
   - `curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim`
   - `sudo pip install neovim`
-  - `nvim` once open `:PluginInstall`
+  - `nvim` once open `:PlugInstall`
   - `nvim +PluginInstall +qall`
   - `nvim +UpdateRemotePlugins +qall`
 * Install NordVPN
-  - `pacin openvpn-nordvpn`
+  - `pacman -S openvpn-nordvpn`
   - `sudo nordvpn rank nz`
   - `sudo nordvpn start [first item in the list]`
 
@@ -75,18 +75,19 @@ scratch this time.
 ## Install GUI
 
 * Install X11
-  - `pacin xorg-server xorg-xinit xorg-xrandr xf86-video-intel xf86-input-synaptics pacin i3 dmenu dmenu-frecency feh`
+  - `pacman -S xorg-server xorg-xinit xorg-xrandr xf86-video-intel xf86-input-synaptics i3 dmenu feh polkit lxqt-policykit`
+  - At some point, install `dmenu-frecency` from the AUR
 
 ## Setup Logitech MX Master
 
-* Install pairing tool: `pacin solaar`
+* Install pairing tool: `pacman -S solaar`
 * Pair with device : `solaar-cli pair`
 * Turn on mouse
 
 
 ## Sound
 
-* `pacin pulseaudio pulseaudio-alsa pulseaudio-jack`
+* `pacman -S pulseaudio pulseaudio-alsa pulseaudio-jack`
 * Join `audio` group with `sudo gpasswd -a don audio`
   - To enable in the current terminal (without having to log out and in): `newgrp audio`
 * Add this line to `/etc/security/limits.conf` (need `sudo`)
@@ -97,7 +98,7 @@ scratch this time.
 
 ## Docker
 
-* Install docker with `pacin docker docker-compose`
+* Install docker with `pacman -S docker docker-compose`
 * Follow the [instructions for setting up Docker on Arch](https://wiki.archlinux.org/index.php/Docker)
 * Join `docker` group with `sudo gpasswd -a don docker`
   - To enable in the current terminal (without having to log out and in): `newgrp docker`
