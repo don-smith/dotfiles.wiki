@@ -23,7 +23,6 @@ scratch this time.
   - `passwd don`
   - `visudo` and uncomment the line that adds the `wheel` group
 * Log out and back in as me
-* `chsh -s /bin/zsh`
 
 
 ## Install dotfiles
