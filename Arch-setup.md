@@ -9,7 +9,9 @@ scratch this time.
 ## Arch Installation
 
 * Start with a bootable thumb drive that includes the latest version
-* Follow along with this [Arch Linux Installation Guide for an encrypted filesystem](https://gist.github.com/HardenedArray/31915e3d73a4ae45adc0efa9ba458b07).
+  - `dd if=archlinux-date-x86_64.iso of=/dev/sdb bs=1M status=progress; sync`
+* Go through the normal installation instructions while keeping these things in mind
+  - **Install essential packages**: add `grub efibootmgr intel-ucode iwd networkmanager neovim` to the list
 
 
 ## Setup default shell and user
