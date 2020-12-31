@@ -37,9 +37,9 @@ scratch this time.
 
 ## Prepare terminal
 
-* `pacin termite polkit-gnome xclip tmux hub neovim nodejs-lts-carbon yarn fzf tree zsh-syntax-highlighting`
+* `pacman -S termite xclip tmux hub neovim tree zsh-syntax-highlighting`
 * Install NVM
-  - `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash`
+  - `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash`
   - `nvm install --lts`
   - `nvm use --lts`
   - `nvm alias default [latest LTS version]`
