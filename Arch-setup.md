@@ -47,7 +47,7 @@ scratch this time.
 * Install Oh-my-Zsh
   - `sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 * Install OMZ Spaceship theme
-  - `curl -o - https://raw.githubusercontent.com/denysdovhan/spaceship-zsh-theme/master/install.zsh | zsh`
+  - `npm install -g spaceship-prompt`
 * Install Tmux
   - `mkdir -p ~/.tmux/plugins`
   - `gcl https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
