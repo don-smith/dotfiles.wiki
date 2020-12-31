@@ -37,7 +37,7 @@ scratch this time.
 
 ## Prepare terminal
 
-* `pacman -S termite xclip tmux hub neovim tree zsh-syntax-highlighting`
+* `pacman -S termite xclip tmux hub neovim tree zsh-syntax-highlighting base-devel`
 * Install NVM
   - `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash`
   - `nvm install --lts`
@@ -60,7 +60,7 @@ scratch this time.
   - `sudo pip install powerline-status`
   - `gcl https://github.com/powerline/fonts.git ~/repos/powerline-fonts`
   - `~/repos/powerline-fonts/install.sh`
-* Install NeoVim
+* Setup NeoVim
   - `curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim`
   - `sudo pip install neovim`
   - `nvim` once open `:PluginInstall`
@@ -69,22 +69,7 @@ scratch this time.
 * Install NordVPN
   - `pacin openvpn-nordvpn`
   - `sudo nordvpn rank nz`
-  - `suo nordvpn start [first item in the list]`
-* Install yaourt using [these instructions](https://archlinux.fr/yaourt-en)
-
-
-## Install CrashPlan
-
-* `pacin crashplan-pro`
-* Enable and start CrashPlan service
-
-  ```
-  sudo systemctl enable crashplan-pro
-  sudo systemctl start crashplan-pro
-  ```
-
-* Installation path is `/opt/crashplan/bin` (should be in `$PATH`)
-* Executable is `CrashPlanDesktop`
+  - `sudo nordvpn start [first item in the list]`
 
 
 ## Install GUI
