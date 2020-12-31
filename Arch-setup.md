@@ -76,7 +76,7 @@ scratch this time.
 
 * Install X11
   - `pacman -S xorg-server xorg-xinit xorg-xrandr xf86-video-intel xf86-input-synaptics i3 dmenu feh polkit lxqt-policykit`
-  - At some point, install `dmenu-frecency` from the AUR
+  - At some point, install `dmenu-frecency` and `starship` from the AUR
 
 ## Setup Logitech MX Master
 
